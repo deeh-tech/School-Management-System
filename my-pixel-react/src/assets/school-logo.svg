@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Brightview Academy crest</title>
+  <path d="M32 3 57 12v17c0 15-10.1 25.8-25 32C17.1 54.8 7 44 7 29V12l25-9Z" fill="#17243d"/>
+  <path d="M32 8.5 51.5 16v13.1c0 11.7-7.4 20.3-19.5 26-12.1-5.7-19.5-14.3-19.5-26V16L32 8.5Z" fill="#315bea" stroke="#fff" stroke-width="2"/>
+  <path d="M20 29h24v4H20zm4-8h16v4H24zm8-7 10 5H22l10-5Z" fill="#fff"/>
+  <path d="M24 33v10m8-10v10m8-10v10M20 43h24v4H20z" fill="#fff"/>
+</svg>

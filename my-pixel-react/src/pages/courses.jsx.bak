@@ -1,0 +1,16 @@
+function Courses (){
+    return(
+        <main>
+            <h2>Available Courses</h2>
+            
+            <div className="course-card">
+                <h3>React.js</h3>
+                <p>Learn React software design</p>
+
+            </div>
+
+
+        </main>
+    );
+}
+export default Courses; 

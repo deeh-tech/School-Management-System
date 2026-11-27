@@ -1,0 +1,63 @@
+/* Student cards */
+
+.student-card,
+
+.course-card {
+
+    background-color: #f8fafc;
+
+    padding: 20px;
+
+    margin: 15px auto;
+
+    max-width: 500px;
+
+    border-radius: 8px;
+
+    border-left: 4px solid #2563eb;
+
+    text-align: left;
+
+}
+
+ 
+
+.student-card h3,
+
+.course-card h3 {
+
+    color: #172554;
+
+    margin-bottom: 10px;
+
+}
+
+ 
+
+/* Page content */
+
+main {
+
+    max-width: 1000px;
+
+    margin: 40px auto;
+
+    padding: 40px 20px;
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    min-height: 250px;
+
+}
+
+ 
+
+main h2 {
+
+    margin-bottom: 20px;
+
+    color: #172554;
+
+}

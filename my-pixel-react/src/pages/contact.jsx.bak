@@ -1,0 +1,11 @@
+function Contact(){
+    return(
+        <main>
+            <h2>Contact Us</h2>
+            <p>Email: info@pixel.com</p>
+            <p>Phone: +25478345127</p>
+            <p>Location: Nairobi,Kenya</p>
+        </main>
+    );
+}
+export default Contact;

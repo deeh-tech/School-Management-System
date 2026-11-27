@@ -1,0 +1,40 @@
+import { useState } from "react";
+
+const initialStudents = [
+  ["DJ","Damaris Jebet","Grade 10","Web Development","damaris@brightview.ac.ke","Active"],
+  ["MN","Mercyline Njoki","Grade 10","React.js","mercyline@brightview.ac.ke","Active"],
+  ["JK","James Kamau","Grade 9","Computer Science","james@brightview.ac.ke","Active"],
+  ["AO","Amina Otieno","Grade 11","Applied Mathematics","amina@brightview.ac.ke","Pending"],
+  ["BW","Brian Wekesa","Grade 8","Science","brian@brightview.ac.ke","Active"]
+];
+
+function Students() {
+  const [query,setQuery] = useState("");
+  const [grade,setGrade] = useState("All grades");
+  const students = initialStudents.filter(([,,studentGrade,course,,status]) =>
+    `${studentGrade} ${course}`.toLower().includes(query.toLowerCase()) &&
+    (grade === "All grades" || studentGrade === grade)
+  );
+
+  return (
+    <>
+      <div className="page-heading"><div><p className="panel-kicker">STUDENT DIRECTORY</p><h2>All students</h2></div><button className="primary-button">+ Add student</button></div>
+      <section className="stats-grid compact">
+        <article className="stat-card"><div><p>Total students</p><strong>1,284</strong></div></article>
+        <article className="stat-card"><div><p>New this term</p><strong>42</strong></div></article>
+        <article className="stat-card"><div><p>Attendance today</p><strong>94%</strong></div></article>
+        <article className="stat-card"><div><p>Pending records</p><strong>18</strong></div></article>
+      </section>
+      <section className="panel table-panel">
+        <div className="table-tools"><label className="search-box"><span>⌕</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search students or courses" /></label><select value={grade} onChange={e=>setGrade(e.target.value)}><option>All grades</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option></select></div>
+        <div className="table-wrap"><table><thead><tr><th>Student</th><th>Grade</th><th>Course</th><th>Email</th><th>Status</th><th /></tr></thead><tbody>
+          {students.map(([initials,name,studentGrade,course,email,status]) => <tr key={name}><td><div className="student-name"><div className="avatar small">{initials}</div><strong>{name}</strong></div></td><td>{studentGrade}</td><td>{course}</td><td>{email}</td><td><span className={`status-pill ${status.toLowerCase()}`}>{status}</span></td><td><button className="row-action" aria-label={`Actions for ${name}`}>•••</button></td></tr>)}
+        </tbody></table></div>
+        {students.length === 0 && <div className="empty-state">No students match your search.</div>}
+        <div className="table-footer"><span>Showing {students.length} of 1,284 students</span><div><button disabled>‹</button><button className="active-page">1</button><button>2</button><button>3</button><button>›</button></div></div>
+      </section>
+    </>
+  );
+}
+
+export default Students;

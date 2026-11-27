@@ -1,0 +1,22 @@
+function Students(){
+    return(
+        <main>
+            <h2>Our Students</h2>
+            <div className="student-card">
+                <h3>Damaris Jebet</h3>
+                <p>Course :Web Development</p>
+                <p>Email :damaris2@gmail.com</p>
+
+            </div>
+
+             <div className="student-card">
+                <h3>Mercilline Njoki</h3>
+                <p>Course :React.js</p>
+                <p>Email :mercilline12@gmail.com</p>
+
+            </div>
+
+
+        </main>
+    );
+}export default Students;
